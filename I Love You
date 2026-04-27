@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital@1&family=Lora:ital@1&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #fff5f7 0%, #ffdde1 100%);
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            font-family: 'Lora', serif;
+        }
+
+        /* Overlay for the 'Enter' screen */
+        #overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: #fff5f7;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 100;
+            transition: opacity 1s ease;
+        }
+
+        .start-btn {
+            padding: 15px 30px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            background: #d81b60;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(216, 27, 96, 0.3);
+        }
+
+        #main-content {
+            opacity: 0;
+            transition: opacity 2s ease;
+            max-width: 600px;
+            width: 90%;
+            margin: 50px auto;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 50px 30px;
+            border-radius: 40px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .photo-frame {
+            width: 100%;
+            max-width: 350px;
+            margin: 0 auto 40px;
+            border: 12px solid #fff;
+            transform: rotate(-2deg);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            color: #ad1457;
+            margin-bottom: 30px;
+        }
+
+        .poem-text {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            font-style: italic;
+            color: #5d4037;
+            white-space: pre-line;
+            text-align: center;
+        }
+
+        .signature {
+            margin-top: 40px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #d81b60;
+        }
+
+        /* Floating Hearts */
+        .heart-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            color: #f48fb1;
+            animation: floatUp 6s linear forwards;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(110vh) scale(0); opacity: 0; }
+            20% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+        }
+
+        /* Hidden Spotify Player (it will play audio only) */
+        #music-container {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="overlay">
+        <p style="font-family: 'Playfair Display', serif; margin-bottom: 20px;">I made this for you...</p>
+        <button class="start-btn" onclick="startExperience()">Open My Heart</button>
+    </div>
+
+    <div id="music-container">
+        <iframe id="spotify-player" src="https://open.spotify.com/embed/track/2Zbeid7535Lp3yvWqI7O9Q?utm_source=generator&autoplay=1" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </div>
+
+    <div id="main-content">
+        <div class="container">
+            <div class="photo-frame">
+                <img src="us.jpg" alt="Us">
+            </div>
+
+            <h1>If I Ever Become Anything</h1>
+
+            <div class="poem-text">
+                If I ever become anything in this life,
+                let it be the reason
+                you forget how to be sad.
+
+                Not the loud kind of love
+                not fireworks or grand gestures
+                but the quiet one…
+                the kind that sits beside you in silence
+                and still feels like everything.
+
+                I want to learn you
+                like a favorite song
+                not just the chorus,
+                but every hidden lyric,
+                every pause, every breath in between.
+
+                Because even your silences speak…
+                and somehow,
+                I understand them.
+
+                There’s something about you
+                that makes the world feel… softer.
+                Like the sharp edges of life
+                step back
+                just to let you pass.
+
+                And I don’t know how you did it
+                but you turned my ordinary days
+                into something I wait for.
+
+                You didn’t ask to be my home,
+                but somehow…
+                every part of me
+                rests easier when it’s near you.
+
+                If love is a place,
+                then you are the only map
+                I’d ever follow
+                even if it meant getting lost
+                a thousand times.
+
+                Because getting lost in you
+                feels more like being found
+                than anything else I’ve ever known.
+
+                And if forever is real
+                if it truly exists somewhere
+                beyond all this uncertainty
+                then I don’t want eternity
+                unless it has you in it.
+
+                Not beside me.
+                Not near me.
+                But with me
+                in the quiet,
+                in the chaos,
+                in the ordinary moments
+                no one else notices.
+
+                Because you…
+                you are not just someone I love.
+                You are the reason
+                love feels like it was worth discovering
+                in the first place.
+            </div>
+
+            <div class="signature">Forever Yours ❤</div>
+        </div>
+    </div>
+
+    <script>
+        function startExperience() {
+            // Hide overlay
+            document.getElementById('overlay').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('overlay').style.display = 'none';
+                document.getElementById('main-content').style.opacity = '1';
+            }, 1000);
+
+            // Show and try to play music (The user click allows autoplay)
+            document.getElementById('music-container').style.display = 'block';
+
+            // Start hearts
+            setInterval(createHeart, 400);
+        }
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart-particle');
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 10 + 15) + 'px';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }
+    </script>
+</body>
+</html>
